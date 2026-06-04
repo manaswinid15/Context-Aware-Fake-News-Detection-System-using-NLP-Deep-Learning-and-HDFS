@@ -1,0 +1,2 @@
+# Context-Aware-Fake-News-Detection-System-using-NLP-Deep-Learning-and-HDFS
+The primary objective of the project was to identify whether a news article is fake or genuine by analyzing the context, structure, and meaning of the content rather than relying only on keywords.  The system uses Natural Language Processing (NLP) and Deep Learning techniques to understand textual patterns and classify news articles accurately.
